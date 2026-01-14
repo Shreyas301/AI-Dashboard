@@ -1,0 +1,25 @@
+# --- AWS Cloud & Data Lake ---
+boto3==1.28.0            # Official AWS SDK for Python
+s3fs==2023.9.2           # Direct S3 filesystem support for Pandas
+awswrangler==3.4.0       # Powerful AWS utility for S3/Athena/Glue
+pyarrow==13.0.0          # High-performance Parquet & Feather support
+
+# --- AI & LLM Orchestration ---
+openai==1.3.0            # GPT-4 API access
+langchain==0.0.350       # Framework for LLM-driven apps
+langchain-openai==0.0.2  # OpenAI specific LangChain integrations
+python-dotenv==1.0.0     # Managing AWS & API credentials securely
+
+# --- Data Science & Analytics ---
+pandas==2.1.0            # Core data manipulation
+numpy==1.26.0            # Numerical computing
+scikit-learn==1.3.2      # Predictive modeling & ML
+
+# --- Visualization & UI ---
+streamlit==1.28.0        # Dashboard framework
+plotly==5.18.0           # Interactive graphing
+matplotlib==3.8.0        # Static plotting
+
+# --- Testing & CI (GitHub Actions) ---
+pytest==7.4.3            # Testing framework
+moto[s3]==4.2.10         # Mocks S3 for CI/CD pipeline tests
